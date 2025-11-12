@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ficha Militar</title>
+    <link rel="stylesheet" href="./Css/style.css">
+    <script src="./Js/script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="titulo">Ficha de Armamento Militar</h1>
+            <p class="subtitulo">Registro de Controle - Sistema FRAAL</p>
+        </header>
+
+        <section class="dados">
+            <div class="campo">
+                <label for="id">ID do Registro:</label>
+                <input type="text" id="id" placeholder="Ex: 001">
+                <button id="buscarBtn">Buscar</button>
+            </div>
+
+            <div id="resultado" class="resultado oculto">
+                <h2>Dados do Registro</h2>
+                <div class="dados-grid" id="dadosGrid"></div>
+            </div>
+        </section>
+    </div>
+    <footer class="rodape">
+        <p>🪖 Sistema FRAAL © 2025 — Uso restrito às Forças Armadas</p>
+    </footer>
+</body>
